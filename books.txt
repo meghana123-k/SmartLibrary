@@ -1,0 +1,20 @@
+1,The Alchemist,Paulo Coelho,Fiction,true
+2,Atomic Habits,James Clear,SelfHelp,true
+3,Deep Work,Cal Newport,Productivity,true
+4,Java Complete Reference,Herbert Schildt,Programming,true
+5,Python Crash Course,Eric Matthes,Programming,true
+6,Think Like a Monk,Jay Shetty,SelfHelp,true
+7,Rich Dad Poor Dad,Robert Kiyosaki,Finance,true
+8,Data Structures in Java,Goodrich,Programming,true
+9,Operating System Concepts,Silberschatz,Education,true
+10,Machine Learning Basics,Andrew Ng,AI,true
+11,Cracking the Coding Interview,Gayle Laakmann,Programming,true
+12,The Psychology of Money,Morgan Housel,Finance,true
+13,To Kill a Mockingbird,Harper Lee,Fiction,true
+14,Mahabharata,C Rajagopalachari,Mythology,true
+15,Ramayana,Valmiki,Mythology,true
+16,Algorithms,CLRS,Programming,true
+17,Design Patterns,GoF,Programming,true
+18,The Power of Now,Eckhart Tolle,SelfHelp,true
+19,Ikigai,Hector Garcia,SelfHelp,true
+20,Artificial Intelligence,Stuart Russell,AI,true
